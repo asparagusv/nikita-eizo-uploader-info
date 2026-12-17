@@ -1,0 +1,8 @@
+*{box-sizing:border-box}
+:root{color:#152638;background:#fbfaf7;font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;line-height:1.9;--accent:#00675d}
+body{margin:0}header,main,footer{width:min(100% - 44px,820px);margin:auto}header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+header{padding:28px 0;border-bottom:1px solid #c8cfcb}a{color:var(--accent);text-underline-offset:4px;text-decoration-thickness:1px}a:hover{color:#a23a1a}
+.logo{display:flex;align-items:center;gap:12px;color:#152638;font-weight:800;text-decoration:none;letter-spacing:.08em;font-size:18px}
+.logo:before{content:'';width:31px;height:31px;background:var(--accent);clip-path:polygon(0 0,25% 0,72% 55%,72% 0,100% 0,100% 100%,76% 100%,28% 45%,28% 100%,0 100%)}
+nav,footer{font-size:14px}nav a[aria-current]{color:#152638;font-weight:bold}main{padding:60px 0 70px}h1,h2{line-height:1.45;text-wrap:balance}h1{font-size:clamp(27px,5vw,44px);margin:9px 0 24px;letter-spacing:-.04em}h2{font-size:22px;margin:40px 0 10px}p{margin:10px 0}small{color:var(--accent);letter-spacing:.12em;font-weight:700}.lead{font-size:18px}ol{padding:0;list-style:none;counter-reset:steps;margin-top:38px}li{counter-increment:steps;position:relative;padding:24px 0 24px 62px;border-top:1px solid #c8cfcb}li:before{content:counter(steps,decimal-leading-zero);position:absolute;left:0;top:24px;color:var(--accent);font:bold 24px/1.4 monospace}li h2{margin:0}li p{margin-bottom:0}footer{padding:24px 0 40px;border-top:1px solid #c8cfcb;color:#475666}
+@media(max-width:640px){main{padding:38px 0}nav{font-size:13px;gap:13px}li{padding-left:44px}li h2{font-size:19px}}
